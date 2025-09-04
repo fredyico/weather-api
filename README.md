@@ -30,5 +30,6 @@ Params: city (str), hours (3–120, multiple of 3), units
 curl "http://127.0.0.1:8000/forecast?city=Halifax&hours=24&units=imperial"
 ```
 
+
 ```md
 Create `.env` from `.env.example` and set `OPENWEATHER_API_KEY`. Do **not** commit `.env` with your own key. 
